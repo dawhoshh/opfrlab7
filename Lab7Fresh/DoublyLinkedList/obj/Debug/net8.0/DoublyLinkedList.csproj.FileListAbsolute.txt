@@ -1,0 +1,11 @@
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\bin\Debug\net8.0\DoublyLinkedList.deps.json
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\bin\Debug\net8.0\DoublyLinkedList.dll
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\bin\Debug\net8.0\DoublyLinkedList.pdb
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.AssemblyInfoInputs.cache
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.AssemblyInfo.cs
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.csproj.CoreCompileInputs.cache
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.dll
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\refint\DoublyLinkedList.dll
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\DoublyLinkedList.pdb
+C:\Users\dawhoshh\Desktop\Lab7Fresh\DoublyLinkedList\obj\Debug\net8.0\ref\DoublyLinkedList.dll
